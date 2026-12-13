@@ -1,0 +1,3 @@
+Experiment 02: 
+To learn the basic commands of the Linux operating system for navigation (ls, cd), file manipulation
+ (cp, mv, rm) and file viewing (cat, less), and the commands whereis and whatis, along with their options.

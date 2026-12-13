@@ -1,0 +1,3 @@
+Experiment 01: 
+To install and configure Linux (Ubuntu in VirtualBox), set up and use the GCC compiler 
+and Makefile for program compilation and automation, and work with Linux file timestamps.

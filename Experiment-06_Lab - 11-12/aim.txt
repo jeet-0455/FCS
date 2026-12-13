@@ -1,0 +1,3 @@
+Experiment 06: 
+To implement Linux memory management commands (free, vmstat) and the memory allocation system calls 
+(malloc, sbrk), and to analyse how memory is allocated and used by running processes.

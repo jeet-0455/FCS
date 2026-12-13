@@ -1,0 +1,3 @@
+Experiment 05: 
+To write programs that create and manage processes using the system calls fork(), exec() and wait(), 
+and to study the parent-child relationship and the process life cycle in Linux.

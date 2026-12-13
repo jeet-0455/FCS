@@ -1,0 +1,3 @@
+Experiment 07: 
+To understand the basic concepts of version control and perform the fundamental Git operations: 
+repository creation, staging, committing and viewing the commit history.
