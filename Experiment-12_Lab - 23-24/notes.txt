@@ -1,6 +1,0 @@
-# Experiment 12: Virtualization using a Virtual Machine
-
-- Hypervisor Used: <Hypervisor Name, e.g., Oracle VirtualBox / VMware> on <Host OS>
-- Guest OS: <Guest OS & Version, e.g., Ubuntu 24.04 LTS (64-bit)>
-- VM Hardware Config: <RAM Size>, <vCPUs>, <Virtual Disk Size>
-- Additional Setup: <Guest Additions / Snapshot details>
